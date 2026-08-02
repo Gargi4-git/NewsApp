@@ -10,7 +10,7 @@ const Navbar = (props) => {
 
     return (
       <div>
-        <nav className="navbar navbar-expand-dark bg-body-dark">
+        <nav className="navbar fixed-top navbar-expand-dark bg-body-dark">
           <div className="container-fluid">
             <Link className="navbar-brand" to="#">
               NewsMonkey

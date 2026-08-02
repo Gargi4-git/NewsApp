@@ -56,7 +56,7 @@ const  handlePrevClick = async () => {
   
   setPage(page + 1);
   setLoading(true);
-      let url = `https://newsapi.org/v2/top-headlines?country=${props.country}&category=${props.category}&apiKey=dbe21877e7184a2b999d2161430efe3f&page=$${page + 1}&pageSize=${props.pageSize}`;
+      let url = `https://newsapi.org/v2/top-headlines?country=${props.country}&category=${props.category}&apiKey=dbe21877e7184a2b999d2161430efe3f&page=${page + 1}&pageSize=${props.pageSize}`;
     let data = await fetch(url);
     let parseData = await data.json();
     if (parseData.status !== "ok") {
