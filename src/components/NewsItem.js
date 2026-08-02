@@ -1,11 +1,9 @@
-import React, { Component } from "react";
+import React from "react";
 
-export class NewsItem extends Component {
- 
-  render() {
-   let {title, description, imageUrl, newsUrl, author, date, source} = this.props;
-    return (
-      <div>
+const NewsItem = (props) => {
+  let {title, description, imageUrl, newsUrl, author, date, source} = props;
+  return (
+    <div>
         <div className="card" >
           <img src={!imageUrl?"https://images.macrumors.com/t/Sa45WpyBk4fP8VHn6dTWNNsULG8=/1960x/article-new/2025/10/M5-MacBook-Pro.jpg":imageUrl} className="card-img-top" alt="..." />
           <div className="card-body">
@@ -23,6 +21,5 @@ export class NewsItem extends Component {
       </div>
     );
   }
-}
 
 export default NewsItem;
